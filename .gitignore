@@ -1,0 +1,16 @@
+# Ejecutables y archivos compilados
+*.exe
+*.out
+*.o
+*.obj
+
+# Carpetas de compilación
+build/
+bin/
+
+# Archivos temporales y del editor
+*.tmp
+*.swp
+.vscode/
+.idea/
+
