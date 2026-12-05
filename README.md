@@ -37,7 +37,7 @@ PackOptima/
 Desde la carpeta principal del proyecto:
 
 ```bash
-g++ -std=c++17 -Wall -Wextra -o packoptima src/main.cpp
+c++ -std=c++17 -Wall -Wextra -o packoptima src/main.cpp
 ./packoptima
 ```
 
