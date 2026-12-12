@@ -20,11 +20,9 @@ PackOptima/
 └── README.md
 ```
 
-## Integrantes
+## Autor
 
-- [Nombre 1]
-- [Nombre 2]
-- [Nombre 3]
+- Anthony Miguel Angel Flores Pinto
 
 ## Estado actual: Examen Final
 

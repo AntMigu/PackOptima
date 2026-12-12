@@ -1,7 +1,7 @@
 # PackOptima: optimizacion de carga para reparto local
 
 **Curso:** Analisis y Diseno de Algoritmos  
-**Integrantes:** [Nombre 1], [Nombre 2], [Nombre 3]  
+**Autor:** Anthony Miguel Angel Flores Pinto  
 **Repositorio:** https://github.com/AntMigu/PackOptima
 
 ## 1. Introduccion y planteamiento del problema
