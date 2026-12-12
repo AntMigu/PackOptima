@@ -17,3 +17,6 @@ bin/
 # Archivos temporales de generacion de documentos
 tmp/
 
+# Material personal de preparacion del video
+docs/GUION_Y_RUBRICA.md
+

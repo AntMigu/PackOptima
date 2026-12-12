@@ -45,7 +45,7 @@ def table(rows, widths=None):
 story = [Spacer(1, 3 * cm), p("PACKOPTIMA", "TitleCenter"),
          p("Optimizacion de carga para reparto local", "TitleCenter"), Spacer(1, 1.2 * cm),
          p("Curso: Analisis y Diseno de Algoritmos"),
-         p("Integrantes: [Nombre 1] - [Nombre 2] - [Nombre 3]"),
+         p("Autor: Anthony Miguel Angel Flores Pinto"),
          p("Repositorio: https://github.com/AntMigu/PackOptima"),
          Spacer(1, 8 * cm), p("Informe tecnico - Examen Final 2026-2", "TitleCenter"), PageBreak()]
 
