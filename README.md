@@ -2,9 +2,11 @@
 
 PackOptima es un proyecto en C++ para apoyar la carga de una camioneta de reparto local. El problema consiste en elegir los paquetes que generen la mayor ganancia posible sin superar la capacidad de peso disponible.
 
-## Algoritmo implementado
+## Algoritmos implementados
 
-El programa usa el problema de la Mochila 0/1 con Programación Dinámica, mediante un enfoque *bottom-up*. Se construye una tabla donde cada posición guarda la mejor ganancia posible usando una cantidad de paquetes y una capacidad determinada. Al final, se recorre la tabla para identificar cuáles paquetes forman la solución óptima.
+1. **Programación Dinámica (Mochila 0/1, bottom-up):** construye una tabla donde cada posición guarda la mejor ganancia posible usando una cantidad de paquetes y una capacidad determinada. Después reconstruye los paquetes de la solución óptima.
+
+2. **Algoritmo Voraz (Greedy):** ordena los paquetes por su relación ganancia/peso y agrega cada paquete que aún cabe. Es rápido, aunque no siempre alcanza la ganancia óptima de una mochila 0/1.
 
 Cada paquete solo se puede seleccionar una vez; por eso se trata de una mochila 0/1.
 
@@ -14,8 +16,6 @@ Cada paquete solo se puede seleccionar una vez; por eso se trata de una mochila 
 PackOptima/
 ├── src/
 │   ├── main.cpp
-│   └── greedy/
-│       └── greedy_parcial.cpp
 ├── .gitignore
 └── README.md
 ```
@@ -26,11 +26,11 @@ PackOptima/
 - [Nombre 2]
 - [Nombre 3]
 
-## Estado actual: Avance 2
+## Estado actual: Examen Final
 
-- Implementación funcional de la Mochila 0/1 con Programación Dinámica.
-- Menú con dos casos de prueba y opción para ingresar paquetes manualmente.
-- El algoritmo Greedy está iniciado en una rama aparte (`feature/greedy`): por ahora ordena los paquetes por relación ganancia/peso, pero todavía no está conectado al menú principal ni realiza la selección final.
+- Dos algoritmos funcionales para el mismo problema: Programación Dinámica y Voraz.
+- Menú con dos casos de prueba, ingreso manual y módulo de experimentación.
+- Pruebas experimentales automatizadas para tamaños pequeño, mediano y grande, con tiempos reales medidos en milisegundos mediante `std::chrono`.
 
 ## Compilación y ejecución
 
@@ -46,4 +46,6 @@ En Windows con PowerShell, ejecuta el programa así:
 ```powershell
 .\packoptima.exe
 ```
+
+En el menú, selecciona la opción **4** para ejecutar las pruebas experimentales.
 
